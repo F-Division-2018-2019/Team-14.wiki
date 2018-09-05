@@ -10,5 +10,6 @@
   *Local shops
  
   *online sites
+
  
 2)What are existing solutions?
