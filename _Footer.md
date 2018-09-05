@@ -10,3 +10,4 @@ But until now, one water-strider feat that researchers could not explain or copy
 Now, scientists have solved the mystery of how these insects accomplish these amazing leaps, and the researchers have built a robot capable of such jumps.
 
 "We have revealed the secret of jumping on water using robotics technology," co-senior study author Kyu-Jin Cho, director of the Biorobotics Laboratory at Seoul National University, told Live Science. "Natural organisms give a lot of inspiration to engineers."
+https://www.livescience.com/51728-insect-inspired-robot-jumps-on-water.html
