@@ -3,9 +3,9 @@
 
   *Internet
 
-  *You Tubevedios
+  *YouTube videos
 
-  *Books
+  *Books 
 
   *Local shops
  
