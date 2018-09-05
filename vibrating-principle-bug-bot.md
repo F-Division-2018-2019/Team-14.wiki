@@ -10,5 +10,4 @@ Image (1)https://winstructables.com/id/Insect-Bot-mini/
  
 Stick both servos together by using double sided foam tape. Front servo shaft in top and rear servo shaft on the backside.
 Make sure you align them properly that they build a nice body for the robot.
-## Step 2: Servos Wrapped
-Image (2)https://winstructables.com/id/Insect-Bot-mini/
+
