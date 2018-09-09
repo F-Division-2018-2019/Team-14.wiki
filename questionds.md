@@ -18,3 +18,7 @@
 5)What kind of energy source do you have in your museum?
 
  =Small battery/direct charging.|Constraint
+6)how to to reacive the signals?
+
+ =reacive the signals through anteena
+7)
