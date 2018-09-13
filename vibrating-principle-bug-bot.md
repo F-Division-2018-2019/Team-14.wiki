@@ -1,7 +1,7 @@
 ## Building a bug bot on vibrating principle
 The following is the step by step description, how to assemble the robot and This first video shows how the robot could walk after switching it on for the first time and without adjusting the legs  
 
-vedio (1)https://winstructables.com/id/Insect-Bot-mini/
+video (1)https://winstructables.com/id/Insect-Bot-mini/
 
 ## Step 1: Servos Building the Body
 Image (1)https://winstructables.com/id/Insect-Bot-mini/
