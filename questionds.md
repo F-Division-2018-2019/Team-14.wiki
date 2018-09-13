@@ -19,8 +19,8 @@
 
  =Small battery/direct charging.|Constraint
 
-6)how to to reacive the signals?
+6)how to to receive the signals?
 
- =reacive the signals through anteena.|objective
+ =reacive the signals through antenna.|objective
 
 7)
