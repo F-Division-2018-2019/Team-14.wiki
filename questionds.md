@@ -21,6 +21,6 @@
 
 6)how to to receive the signals?
 
- =reacive the signals through antenna.|objective
+ =receive the signals through antenna.|objective
 
 7)
