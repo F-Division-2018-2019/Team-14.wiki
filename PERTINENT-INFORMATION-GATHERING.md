@@ -1,28 +1,14 @@
-# Pertinent information gathering
-1)What kind of information sourses are to be serched?
-
-  *Internet
-
-  *YouTube videos
-
-  *Books 
-
-  *Local shops
- 
-  *online sites
+## partinant information gathering
 
  
-2)What are existing solutions?
+## What are existing solutions?
+![](https://thingiverse-production-new.s3.amazonaws.com/assets/4c/a5/fd/74/e3/20150202_091915.jpg)
+![](https://media2.s-nbcnews.com/j/streams/2013/may/130502/6c7190347-roboticinsectphoto02.nbcnews-ux-2880-1000.jpg)
                           
 
 
- ##  WORDS FIRST TINY FLYING ROBOT
-
-
-
-
-
-video (1)https://www.bbc.com/news/science-environment-22380287
+ ##  WORDS FIRST TINY FLYING ROBOT## ## 
+![](https://images.indianexpress.com/2015/10/robobee-main.jpg)
 
  Scientists in the US have created a robot the size of a fly that is able to perform the agile manoeuvres of the ubiquitous insects. 
 This "robo-fly", built from carbon fibre, weighs a fraction of a gram and has super-fast electronic "muscles" to power its wings. 
@@ -42,3 +28,35 @@ By very rapidly switching the voltage on and off, the scientists were able to ma
 
 Image(2)Same web site or put a flying incect image  
 The main goal of this research was to understand how insect flight works, rather than to build a useful robot.
+
+|cases|mechanical parts| electronic parts |
+|-----|----------------|------------------|
+|Flight|wings|motars|
+|senses|no|optical flow sensors|
+|mechanical support| Legs | no |
+
+
+## existing solution for leged bug bot
+## HEXA
+![](https://i.ytimg.com/vi/gYy62ZT3vdc/hqdefault.jpg)
+
+Meet HEXA
+HEXA is agile, smart and compact enough to fit in your backpack. HEXA has a high degree of maneuverability, to deliver versatility of movements and actions, and can nimbly handle different environments and terrains. This is the ideal robotic body to start creating on.
+
+
+
+![](https://ksr-ugc.imgix.net/assets/017/978/867/7c804910c5e579cc0862a7bd9b0c0ae6_original.gif?ixlib=rb-1.1.0&w=680&fit=max&v=1503097723&auto=format&gif-q=50&q=92&s=bc437ff6da55b303c43ab3baf501a6d9)
+
+HEXA’s optical and spatial sensors allow it to watch and learn from the world around it, and allow you to create interesting and intelligent functionality. Sensors include: 720P camera with night vision; 3-axis accelerometer; distance measuring sensor; infrared transmitter.
+![](https://ksr-ugc.imgix.net/assets/017/926/867/ed0fa899c2a5fc4dee6013d28069a6cf_original.gif?ixlib=rb-1.1.0&w=680&fit=max&v=1502799453&auto=format&gif-q=50&q=92&s=d4668e12823ba4690c36cae7210a28d0)
+
+MIND: OS + SDK
+MIND is based on the Linux kernel and is optimized for robots. It integrates various libraries and drivers to easily control the robot hardware and network. With MIND, you create movements and applications that bring your robotic ideas to life.
+![](https://ksr-ugc.imgix.net/assets/017/926/891/c031c46e45466454d77469364c490434_original.gif?ixlib=rb-1.1.0&w=680&fit=max&v=1502799553&auto=format&gif-q=50&q=92&s=20d93c98aa14e777f37f3f93971ff243)
+With MIND, you choose how you want to develop and build, using either a Golang-powered SDK or a sandbox-style 3D Simulator.
+![](https://ksr-ugc.imgix.net/assets/017/926/896/c6088baa730ca7415f18b818c89b9eca_original.gif?ixlib=rb-1.1.0&w=680&fit=max&v=1502799579&auto=format&gif-q=50&q=92&s=a1e5455b34ac2721615714cf086eb57e)
+
+![](https://ksr-ugc.imgix.net/assets/017/954/258/6e410c432d9d47b5452cde43f73c6aa5_original.jpg?ixlib=rb-1.1.0&w=680&fit=max&v=1502953065&auto=format&gif-q=50&q=92&s=d77d44147131423532efe737abd7536f)
+
+![](https://youtu.be/5OQrAyfnBBo)
+
