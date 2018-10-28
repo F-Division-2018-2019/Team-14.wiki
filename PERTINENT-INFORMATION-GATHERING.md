@@ -60,7 +60,7 @@ With MIND, you choose how you want to develop and build, using either a Golang-p
 
 ![](https://youtu.be/5OQrAyfnBBo)
 
-## Vibrating Principle
+## ## Vibrating Principle Bug Bot 1
 Building a bug bot on vibrating principle
 The following is the step by step description, how to assemble the robot and This first video shows how the robot could walk after switching it on for the first time and without adjusting the legs
 
