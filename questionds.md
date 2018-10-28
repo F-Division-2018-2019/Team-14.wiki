@@ -23,4 +23,3 @@
 
  =receive the signals through antenna.|objective
 
-7)
