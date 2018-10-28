@@ -60,7 +60,7 @@ With MIND, you choose how you want to develop and build, using either a Golang-p
 
 ![](https://youtu.be/5OQrAyfnBBo)
 
-Vibrating Principle
+## Vibrating Principle
 Building a bug bot on vibrating principle
 The following is the step by step description, how to assemble the robot and This first video shows how the robot could walk after switching it on for the first time and without adjusting the legs
 
@@ -71,7 +71,7 @@ Image (1)https://winstructables.com/id/Insect-Bot-mini/
 
 Stick both servos together by using double sided foam tape. Front servo shaft in top and rear servo shaft on the backside. Make sure you align them properly that they build a nice body for the robot.
 
-Vibrating Principle Bug Bot 2
+## Vibrating Principle Bug Bot 2
 Step 2: Servos Wrapped
 Image (2) https://www.instructables.com/id/Insect-Bot-mini/
 
@@ -87,7 +87,7 @@ Image (4)https://www.instructables.com/id/Insect-Bot-mini
 
 Put the two ends of the wire leg through the second hole from the center and then bend the two legs apart as seen in the picture. Hold the wire leg and the servo horn with pliers and bend the wire close to the servo horn down. You may use the servo horn shown on the picture or any other one which comes with those micro servos.
 
-Vibrating Principle Bug Bot 3
+## Vibrating Principle Bug Bot 3
 ## Step 5: Attaching the Legs to the Servos
 Image (6) https://www.instructables.com/id/Insect-Bot-mini/
 
