@@ -85,5 +85,19 @@ Bend the wire in a V shape like shown in the picture. The tips of both wire ends
 Step 4: Attaching Legs to the Servo Horn
 Image (4)https://www.instructables.com/id/Insect-Bot-mini
 
-Put the two ends of the wire leg through the second hole from the center and then bend the two legs apart as seen in the picture. Hold the wire leg and the servo horn with pliers and bend the wire close to the servo horn down. You may use the servo horn shown on the picture or any other one which comes with those micro servos
+Put the two ends of the wire leg through the second hole from the center and then bend the two legs apart as seen in the picture. Hold the wire leg and the servo horn with pliers and bend the wire close to the servo horn down. You may use the servo horn shown on the picture or any other one which comes with those micro servos.
+
+Vibrating Principle Bug Bot 3
+## Step 5: Attaching the Legs to the Servos
+Image (6) https://www.instructables.com/id/Insect-Bot-mini/
+
+Attach the servo horns with the wire legs to the servo by fixing them with the small screw. For that step I assume that you are familiar with Arduino and how to center a servo. Please center your servos before that step. If your servos are not centered then you may fix that later after switching the robot on for the first time.
+
+## Step 6: Sensor Holder
+Image (7)  https://www.instructables.com/id/Insect-Bot-mini/
+
+Use scissors to cut the sensor holder out of a plastic sheet, cardboard or aluminium, well you even could use a Dremel tool and cut it out of an old CD/DVD. Make sure the upper part is minimum 45mm wide to attach the infrared sensor.
+The base need to be 10mm wide to attach the holder on the servo.
+
+Optional: Bend the end about 5mm to double the material thickness, if you are using thin plastic in order to have more grip for the screw. Punch/drill a tiny hole in the bottom. These holes should not be bigger than the diameter of the screw to guarantee the screw is holding. Attach the sensor holder with a screw from the servo accessory at the top of the front servo.
 
