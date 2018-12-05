@@ -1,5 +1,5 @@
 
-Client: Raghu Adi sir
+Client: vinay sir
 ## Users: People of all ages
 |Sl.No|	Questions for client	|parameters|
 |-----|-------------------------|----------|
@@ -50,29 +50,7 @@ The bug bot should move around,flatten it's wings and should communicate with th
 PROBLEM DEFINITION (version 1.3)
 Newly launched insect museum is willing to make an aesthetically pleasing remote controlled bug bot through which they can show the audience basic features of insect like locomotion, colour, wings ,flexible antennae and their capability of sensing object and light. The bug model should run for 3 hours. It should be user friendly and mostly used by people of all age group. The dimensions of bug should be 15cm*8cm. The approximate weight of bug should be 2.5kg. The model should be rigid with the facility of both recharging batteries and dry cells. The bot should be affordable and should not cross a budget of Rs.4000/-.
 
- Pages 5
-
-Find a Page…
-HOME
-CONCEPTUAL DESIGNING__
-NEED STATEMENT
-PERTINENT INFORMATION GATHERING
-PROBLEM DEFINITION
-Clone this wiki locally
-
-https://github.com/F-Division-2018-2019/Team-10.wiki.git
-© 2018 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
+ 
 
 
 
