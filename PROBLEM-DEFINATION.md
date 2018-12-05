@@ -1,13 +1,78 @@
-PROBLEM DEFINATION
-|s.no|questions for client||
-|----|--------------------|-------------------|
-|1|for what purpose this model serve as?|objective|
-|2|do you want the insect to be fully automatic or wireless?|objective|
-|3|who are the users of this model?|objective|
-|1|what are the dimensions of the model?|constraints|
-|2|what's the maximum weight of the model?|constraints|
-|3|what is your budget for this bugbot |Constraint|
-|4|what is the duration of bugbot on one time run?\constraint|
-|5|what type of material 
+
+Client: Raghu Adi sir
+## Users: People of all ages
+|Sl.No|	Questions for client	|parameters|
+|-----|-------------------------|----------|
+|1|For What purpose this model serve as?|Objective|
+|2|Do you want the inscet to be fully automatic or wireless?|Objective|
+|3|Who are the users of this model?|Objective|
+|1|What are the dimensions of the model	|Constraint|
+|2|What's the maximum weight of the model?|Constraint|
+|3|What is your budget for this bug bot?|Constraint|
+|4|What is the duration of bug bot on one time run?|Constraint|
+|5|What type of material should be used?|Constraint|
+|6|Do you want the bug bot to run on rechargeable batteries?|constraint|
+|1|How many functions do you want the bug bot to perform?|function|
+|2|Do you the the bug bot to be installed with sensors so as to detect objects?	|functions|
+List of design objectives :
+Bug bot must be user friendly(easy to use).
+
+Bug bot should be wireless.
+
+Bug bot is used in museum.
+
+Bug bot must be affordable.
+
+It should be rigid.
+
+Pair wise comparison chart
+
+|Goals	|User friendly|	Affordable|	Rigid|	Wireless|	score|
+|-------|-------------|-----------|----------|----------|------------|
+|User friendly|	----	0|	1|	1|	2|
+|Affordable	|0	|----|	0|	1|	1|
+|Rigid|	0|	|1	|----	|1	|2|
+|Wireless|	0|	0|	0|	----|	0|
+Problem definition based on clients interaction(version1.1)
+"Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid."
+
+List of constraints
+Bug bot model should not cost more than 4000/RS.
+It should not weigh more than 2.5kgs.
+The dimensions of the model should be 15cm*8cm.
+The duration of the bug bot should be 3 hours.
+Revised problem definition(version 1.2)
+"Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid.It should not cost more than 4000/Rs.The dimensions of the bug bot should be 15cm*8cm and not weighing more than 2.5kgs.The duration of the bug bot should be 3hrs.
+
+List of functions
+The bug bot should be installed with sensors through which it can detect objects.
+The bug bot should move around,flatten it's wings and should communicate with the device.
+PROBLEM DEFINITION (version 1.3)
+Newly launched insect museum is willing to make an aesthetically pleasing remote controlled bug bot through which they can show the audience basic features of insect like locomotion, colour, wings ,flexible antennae and their capability of sensing object and light. The bug model should run for 3 hours. It should be user friendly and mostly used by people of all age group. The dimensions of bug should be 15cm*8cm. The approximate weight of bug should be 2.5kg. The model should be rigid with the facility of both recharging batteries and dry cells. The bot should be affordable and should not cross a budget of Rs.4000/-.
+
+ Pages 5
+
+Find a Page…
+HOME
+CONCEPTUAL DESIGNING__
+NEED STATEMENT
+PERTINENT INFORMATION GATHERING
+PROBLEM DEFINITION
+Clone this wiki locally
+
+https://github.com/F-Division-2018-2019/Team-10.wiki.git
+© 2018 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Help
+Contact GitHub
+Pricing
+API
+Training
+Blog
+About
+
 
 
