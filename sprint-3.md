@@ -5,9 +5,9 @@ SPRINT 3
 |sl.no.|Part name|Material with which the part is made up of|Description about part|Quantity required|
 |-------|-------|--------|--------|-----|
 |1.|cover |Acrylic sheet|length:200mm breadth :120mm|1|
-|2.|bot eyes|ultrasonic sensor|--|HC-SR04|1|
+|2.|bot eyes|P.I.R sensor|--|HC-SR04|1|
 |3.|connectivity|bluetooth module|HC-05|1|
-|4.|charge|battery|6v|1|
+|4.|charge|Adaptor or battery|6v|1|
 |5.|light|led|2v|2|
 
 
@@ -16,11 +16,11 @@ Statement of expenditure
 
 |sl.no.|item with description|Quantity|Price in Rs.|
 |------|-------|-------|--------|
-|1.|Ardiuno uno| 1|420|
-|2.|bluetooth module|1|240|
-|3.|ultrasonic sensor|1|100|
+|1.|Ardiuno mega| 1|780|
+|2.|bluetooth module|1|360|
+|3.|P.I.R sensor|1|110|
 |4.|bo motor|2|160|
-|5.|DC motor|1|230|
+|5.|bo motor|2|160|
 |6.|6v lead acid battery|1|250|
 |7.|single channel relay|5|450|
 |8.|jumper wires|30|60|
