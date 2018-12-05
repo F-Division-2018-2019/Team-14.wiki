@@ -24,7 +24,7 @@ Statement of expenditure
 |6.|6v lead acid battery|1|250|
 |7.|single channel relay|5|450|
 |8.|jumper wires|30|60|
-|9.|led lights|2|10|
+|9.|led lights|2|10|![](https://user-images.githubusercontent.com/42735435/49541182-05578600-f8f8-11e8-99c4-25ffa7525cdb.png)
 |10.|9v battery|1|50|
 |11.|cable|1|70|
 |12.|decoration|--|250|
