@@ -1,7 +1,3 @@
-### Sprint2
-In the sprint 2 we are 
-|_
-____________`__`___________SPRINT 2
 
 ### PLANNING PHASE
 ### CIRCUIT DIAGRAM
