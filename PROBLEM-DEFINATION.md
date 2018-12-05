@@ -1,9 +1,13 @@
-## Task 2.1  Problem defination
-we need to build a bug bot which has crowling with flight type locomotion insect like wing eyes as sensory organ which uses small battery/direct charging as power sourses,communicates with remote by antina
+PROBLEM DEFINATION
+|s.no|questions for client||
+|----|--------------------|-------------------|
+|1|for what purpose this model serve as?|objective|
+|2|do you want the insect to be fully automatic or wireless?|objective|
+|3|who are the users of this model?|objective|
+|1|what are the dimensions of the model?|constraints|
+|2|what's the maximum weight of the model?|constraints|
+|3|what is your budget for this bugbot |Constraint|
+|4|what is the duration of bugbot on one time run?\constraint|
+|5|what type of material 
 
-## Task 2.2 usecases
-|use cases|mean 1|mean 2|mean 3|mean 4|
------------|-----|------|-------|------
-|locomotion|wheels|crowling|flight|vibration
-|sensory organs|camera|sensors|ir sensors|temp sensors
-|control panel|point to point|continous path|controled path|stop to stop|
+
