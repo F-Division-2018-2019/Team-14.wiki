@@ -1,6 +1,5 @@
 SPRINT 3
 
-![image](https://user-images.githubusercontent.com/42735769/49508785-97846d80-f8a9-11e8-832c-2c18cc7534af.png)
 
 |sl.no.|Part name|Material with which the part is made up of|Description about part|Quantity required|
 |-------|-------|--------|--------|-----|
