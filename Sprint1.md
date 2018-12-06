@@ -33,10 +33,6 @@ made a caterpillar leg.
 |6.|	Nuts and bolts|	--	|M2 x 25mm	|8|
 
 
-### BUILDING PHASE
-
-
-![](https://user-images.githubusercontent.com/42735435/49535702-bf47f580-f8ea-11e8-96c3-11275d370559.jpg)
 
 
 
